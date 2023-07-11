@@ -13,7 +13,7 @@ To import the package, follow these steps:
 - Open Unity 2019 or later
 - Go to `Window > Package Manager`
 - Click the `+` button and select `Add package from git URL`
-- Paste the repository URL https://github.com/srcnalt/KoalaGPT-Unity.git and click `Add`
+- Paste the repository URL https://github.com/CyberKoalaStudios/KoalaGPT-Unity.git and click `Add`
 
 ### Setting Up Your CyberKoala Account
 To use the KoalaGPT API, you need to have an CyberKoala account. Follow these steps to create an account and generate an API key:
