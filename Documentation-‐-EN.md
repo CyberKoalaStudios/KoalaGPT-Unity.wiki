@@ -6,7 +6,7 @@
 ## KoalaGPT Unity Package
 An official Unity package that allows you to use the KoalaGPT API directly in the Unity game engine.
 
-[Imgur](https://i.imgur.com/BYOPVby.png)
+![Imgur](https://i.imgur.com/BYOPVby.png)
 
 ## How To Use
 
